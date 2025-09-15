@@ -1,0 +1,9 @@
+pyspark==3.5.0
+pandas==2.2.0
+mysql-connector-python==8.3.0
+SQLAlchemy==2.0.25
+requests==2.32.3
+
+# Airflow providers
+apache-airflow-providers-mysql==5.5.2
+apache-airflow-providers-apache-spark==4.2.1
